@@ -4,7 +4,7 @@ go 1.26.5
 
 require (
 	github.com/GPA-Gruppo-Progetti-Avanzati-SRL/tpm-cache-common v0.0.25
-	github.com/GPA-Gruppo-Progetti-Avanzati-SRL/tpm-chorus v0.1.3-RC72
+	github.com/GPA-Gruppo-Progetti-Avanzati-SRL/tpm-chorus v0.1.3-RC73
 	github.com/GPA-Gruppo-Progetti-Avanzati-SRL/tpm-common v0.2.4
 	github.com/GPA-Gruppo-Progetti-Avanzati-SRL/tpm-databricks-common v0.0.9
 	github.com/GPA-Gruppo-Progetti-Avanzati-SRL/tpm-http-archive v0.1.28
